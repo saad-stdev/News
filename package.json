@@ -1,0 +1,24 @@
+{
+  "name": "newsdesk-bd",
+  "version": "0.1.0",
+  "description": "Multi-source news aggregation platform focused on Bangladesh (RSS/official feeds only, publisher-attributed)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "ingest": "node server/ingest/cli.js",
+    "probe": "node scripts/probe-feeds.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@mozilla/readability": "0.6.0",
+    "express": "4.21.2",
+    "fast-xml-parser": "4.5.1",
+    "linkedom": "0.18.15",
+    "zod": "4.6.7"
+  }
+}
